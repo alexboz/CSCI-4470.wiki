@@ -1,3 +1,6 @@
+# 04-22
+This week we did our final presentation. We did not make as much progress as I had hoped we would. But more importantly, we all were exposed to some new technologies that I was not familiar with. I also learned more about open source projects and that there is more to it than just making the code available. Licensing is a large consideration when starting a new project as well as how you keep the team of both internal and external contributors organized.
+
 # 04-08
 This week I finally got the Prisma schema created. It took a little while to read the documentation and familiarize myself with the syntax. The concepts of database structure and relations I was already familiar with it was just slightly confusing to represent that in Prisma's format. With this schema in place the backend functionality can begin to be implemented.
 
