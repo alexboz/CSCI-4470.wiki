@@ -1,3 +1,6 @@
+# 04-08
+This week I finally got the Prisma schema created. It took a little while to read the documentation and familiarize myself with the syntax. The concepts of database structure and relations I was already familiar with it was just slightly confusing to represent that in Prisma's format. With this schema in place the backend functionality can begin to be implemented.
+
 # 04-01
 When Marak Squires wanted to make his opinion heard loud and clear, he took an extreme approach by corrupting some very popular libraries used by Fortune 500s and small developers alike. His goal was to raise awareness of the lack of financial support for open source developers whose work is used in many for-profit software. I think this is an important topic to discuss, perhaps through potential license changes for those tools. But intentionally pushing breaking changes is unprofessional and hurts the reputation of the open source community, and targets more than just Fortune 500s.
 
