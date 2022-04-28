@@ -1,6 +1,9 @@
 # 04-01
 When Marak Squires wanted to make his opinion heard loud and clear, he took an extreme approach by corrupting some very popular libraries used by Fortune 500s and small developers alike. His goal was to raise awareness of the lack of financial support for open source developers whose work is used in many for-profit software. I think this is an important topic to discuss, perhaps through potential license changes for those tools. But intentionally pushing breaking changes is unprofessional and hurts the reputation of the open source community, and targets more than just Fortune 500s.
 
+# 03-18
+Last week was spring break so we did not do much if any work as a break is a break. This put us slightly behind but we discussed what the next steps were to move forward. For me that would be setting up the Prisma database schema which will integrate with Next.js and TypeScript to form the model of the objects in our code.
+
 # 03-04
 This week we setup our repository and development environments. We are using a JavaScript/TypeScript backend with Next.js, so my environment of choice for this is WebStorm. With my favorite IDE it was super simple to clone the repository, setup the ESLinting, get the npm packages installed, and get a test page up and running in the browser.
 
