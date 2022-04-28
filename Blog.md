@@ -1,2 +1,5 @@
 # 04-01
 When Marak Squires wanted to make his opinion heard loud and clear, he took an extreme approach by corrupting some very popular libraries used by Fortune 500s and small developers alike. His goal was to raise awareness of the lack of financial support for open source developers whose work is used in many for-profit software. I think this is an important topic to discuss, perhaps through potential license changes for those tools. But intentionally pushing breaking changes is unprofessional and hurts the reputation of the open source community, and targets more than just Fortune 500s.
+
+# 02-25
+This week we met for the first time as a project group. I chose this project because it solves a problem that we run into all the time in my experience working with the union, which is transitions in club management and knowledge and resources not being passed on. Therefore I think this project is interesting and has a lot of potential. At our meeting this week we discussed the goals for the semester and the technologies we'd like to use.
